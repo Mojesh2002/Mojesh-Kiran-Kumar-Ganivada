@@ -1,0 +1,6 @@
+{
+  "name": "WorkSync",
+  "description": "WhatsApp-style networking application where contacts are organized company-wise, allowing users to start private chats instantly.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
